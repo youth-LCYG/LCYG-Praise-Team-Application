@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LCYG Youth Praise Team Application 2026-2027</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/signature_pad@4.0.0/dist/signature_pad.umd.min.js"></script>
+
+  <style>
+    :root {
+      --brand-blue: #b6e2f8;
+      --brand-blue-dark: #0284c7;
+      --navy-900: #0f172a;
+      --navy-800: #1e293b;
+      --slate-600: #475569;
+      --slate-100: #f1f5f9;
+      --bg-body: #f8fafc;
+      --card-shadow: 0 20px 25px -5px rgba(182, 226, 248, 0.3), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-body);
+      color: var(--navy-800);
+      line-height: 1.75;
+      padding: 40px 16px;
+    }
+
+    .app-container {
+      max-width: 880px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 24px;
+      box-shadow: var(--card-shadow);
+      border: 2px solid var(--brand-blue);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hero-header {
+      background: linear-gradient(135deg, #e0f2fe 0%, #b6e2f8 100%);
+      padding: 48px 32px;
+      text-align: center;
+    }
+
+    .official-logo {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: contain;
+      margin: 0 auto 16px auto;
+      border: 4px solid #ffffff;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.08);
+      display: block;
+      background-color: #ffffff;
+    }
+
+    .hero-title {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--navy-900);
+      letter-spacing: -0.8px;
+    }
+
+    .hero-subtitle {
+      font-size: 15px;
+      color: #0369a1;
+      font-weight: 700;
+      margin-top: 6px;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+    }
+
+    .content-body {
+      padding: 44px 40px;
+    }
+
+    .section-block {
+      margin-bottom: 44px;
+    }
+
+    h2 {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--navy-900);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+      border-bottom: 2px solid var(--slate-100);
+      padding-bottom: 10px;
+    }
+
+    h2::before {
+      content: '';
+      display: inline-block;
+      width: 6px;
+      height: 24px;
+      background: var(--brand-blue-dark);
+      border-radius: 4px;
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--brand-blue-dark);
+      margin: 20px 0 10px 0;
+    }
+
+    p, li {
+      font-size: 15px;
+      color: #334155;
+      margin-bottom: 12px;
+    }
+
+    ul, ol {
+      padding-left: 22px;
+      margin-bottom: 16px;
+    }
+
+    li { margin-bottom: 8px; }
+
+    .quote-card {
+      background: #f0f9ff;
+      border-left: 4px solid var(--brand-blue-dark);
+      border-radius: 0 12px 12px 0;
+      padding: 20px 24px;
+      font-style: italic;
+      margin: 24px 0;
+      color: #0c4a6e;
+    }
+
+    .director-block {
+      margin-top: 28px;
+      background: #fafafa;
+      padding: 18px 24px;
+      border-radius: 14px;
+      border: 1px solid #e2e8f0;
+      border-left: 5px solid var(--brand-blue-dark);
+    }
+
+    .info-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-left: 5px solid var(--brand-blue-dark);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+    }
+
+    .info-card strong {
+      color: var(--navy-900);
+      font-size: 15px;
+    }
+
+    /* Form & Checkbox Matrix */
+    .covenant-card {
+      background: #fafafa;
+      border-top: 2px solid var(--brand-blue);
+      padding: 40px 36px;
+      position: relative;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin-bottom: 8px;
+    }
+
+    .form-input, .form-select, .form-textarea {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-size: 15px;
+      background: #ffffff;
+      font-family: inherit;
+    }
+
+    .checkbox-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .checkbox-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .checkbox-item input {
+      accent-color: var(--brand-blue-dark);
+      width: 17px;
+      height: 17px;
+    }
+
+    .signature-pad-wrapper {
+      background: #ffffff;
+      border: 2px dashed #cbd5e1;
+      border-radius: 12px;
+      position: relative;
+      margin-top: 8px;
+    }
+
+    canvas {
+      width: 100%;
+      height: 160px;
+      border-radius: 12px;
+      cursor: crosshair;
+    }
+
+    .clear-btn {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: #f1f5f9;
+      border: none;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      border-radius: 6px;
+      cursor: pointer;
+      color: #475569;
+    }
+
+    .submit-btn {
+      width: 100%;
+      background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 800;
+      padding: 16px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 10px 15px -3px rgba(2, 132, 199, 0.3);
+      margin-top: 12px;
+    }
+
+    .discreet-admin-btn {
+      position: absolute;
+      bottom: 12px;
+      right: 16px;
+      font-size: 11px;
+      color: #94a3b8;
+      opacity: 0.25;
+      cursor: pointer;
+      user-select: none;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+
+    .discreet-admin-btn:hover {
+      opacity: 0.8;
+    }
+
+    .save-banner {
+      display: none;
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: #16a34a;
+      color: #ffffff;
+      padding: 14px 22px;
+      border-radius: 12px;
+      font-weight: 800;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+      z-index: 9999;
+      cursor: pointer;
+      transition: transform 0.1s;
+    }
+
+    .save-banner:hover {
+      transform: scale(1.03);
+    }
+
+    .loading-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.75);
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 700;
+      z-index: 9999;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    @media (max-width: 640px) {
+      body { padding: 0; }
+      .app-container { border-radius: 0; border: none; }
+      .content-body, .covenant-card { padding: 24px 18px; }
+      .checkbox-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div id="saveBanner" class="save-banner" onclick="saveAndDownloadHTML()">
+  💾 Save Changes & Download index.html
+</div>
+
+<div class="app-container">
+  <!-- Header -->
+  <header class="hero-header">
+    <img src="lcyg-logo-trans.png" alt="LCYG Official Logo" class="official-logo">
+    <h1 class="hero-title">LCYG Praise Team Application</h1>
+    <p class="hero-subtitle">The Lord's Church of Austin Youth Group • 2026–2027</p>
+  </header>
+
+  <!-- Main Content Body -->
+  <main class="content-body" id="handbookContent">
+    
+    <!-- 1. Letter from Praise Team Director -->
+    <section class="section-block">
+      <h2>1. Letter from Praise Team Director</h2>
+      <div class="quote-card">
+        "Yet a time is coming and has now come when the true worshipers will worship the Father in the Spirit and in truth, for they are the kind of worshipers the Father seeks." — John 4:23 (NIV)
+      </div>
+      <p>Dear LCYG Student Worshiper,</p>
+      <p>Thank you for your interest and heart to serve on the <strong>LCYG Youth Praise Team</strong> at The Lord’s Church of Austin. Leading worship before God and standing before your peers is far more than musical performance, personal expression, or artistic talent. It is a sacred calling of humble servant leadership.</p>
+      <p>As a member of the praise team, you are called to prepare not only your instruments and voices, but most importantly <strong>your heart and life</strong>. True praise flows from a lifestyle that honors Jesus Christ seven days a week—at home, at school, and in your private spiritual walk.</p>
+      <p>We do not look for perfection or professional mastery; we look for <strong>faithfulness, humility, teachability, and a passion to encounter God</strong>. May this ministry be a place of spiritual transformation and deep joy as you worship Him.</p>
+      
+      <!-- Director Attribution Card -->
+      <div class="director-block">
+        <p style="margin: 0; font-weight: 800; color: var(--navy-900); font-size: 16px;">David Oh</p>
+        <p style="margin: 0; font-size: 13.5px; color: var(--slate-600);">Praise Team Director, LCYG • The Lord’s Church of Austin</p>
+      </div>
+    </section>
+
+    <!-- 2. Core Vision -->
+    <section class="section-block">
+      <h2>2. Worship Ministry Core Vision</h2>
+      <div style="background: #f0f9ff; border: 2px solid var(--brand-blue); padding: 24px; border-radius: 16px; text-align: center; margin: 20px 0;">
+        <p style="font-size: 13px; font-weight: 800; color: var(--brand-blue-dark); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px;">LCYG Praise Team Vision</p>
+        <p style="font-size: 19px; font-weight: 800; color: var(--navy-900);">"Leading the Congregation into God's Presence<br>with Spirit, Truth, and Excellence."</p>
+        <p style="font-size: 13px; color: var(--slate-600); margin-top: 6px;">(Psalm 33:3)</p>
+      </div>
+
+      <div class="info-card">
+        <strong>1. Worshiper First, Musician Second:</strong><br>
+        A praise team member is first and foremost a sincere worshiper. If we cannot worship God in the pew with our hearts, we cannot lead others from the platform.
+      </div>
+      <div class="info-card">
+        <strong>2. Musical Stewardship & Excellence:</strong><br>
+        We honor God by offering our best preparation. Practice songs thoroughly at home prior to scheduled rehearsals.
+      </div>
+      <div class="info-card">
+        <strong>3. Servant Heart & Unity:</strong><br>
+        No personal ego or competition. We serve each other and build team unity through prayer and mutual encouragement.
+      </div>
+    </section>
+
+    <!-- 3. Available Positions -->
+    <section class="section-block">
+      <h2>3. Available Praise Team Positions</h2>
+      <ul>
+        <li><strong>Vocal Team (Soprano / Alto / Tenor):</strong> Leading congregation in song, vocal harmony, melody confidence, and engaging stage posture.</li>
+        <li><strong>Acoustic Guitar:</strong> Providing rhythmic structure, song intros/outros, and dynamic chord transitions.</li>
+        <li><strong>Electric Guitar:</strong> Melodic lead lines, ambient textures, volume swells, and rhythmic drive.</li>
+        <li><strong>Keyboard / Piano / Synthesizer:</strong> Harmonic foundation, chord voicing, and atmospheric pads.</li>
+        <li><strong>Bass Guitar:</strong> Grounding the groove, timing coordination with drums, and harmonic root structure.</li>
+        <li><strong>Drums & Percussion:</strong> Setting tempo, dynamic build-ups, accents, and maintaining pocket rhythm.</li>
+        <li><strong>AV & Media Tech:</strong> Managing PPT slides, lyrics sync, stage microphones, sound mixer balancing, and live stream camera.</li>
+      </ul>
+    </section>
+
+    <!-- 4. Rehearsal & Attendance Policy -->
+    <section class="section-block">
+      <h2>4. Rehearsal & Attendance Policy</h2>
+      
+      <div class="info-card">
+        <strong>1. Punctuality for Rehearsals & Call Times:</strong><br>
+        Members must arrive on time for scheduled rehearsals and pre-service sound checks. Arriving early to set up personal instruments and tune is essential.
+      </div>
+
+      <div class="info-card">
+        <strong>2. Mandatory 2-Week Advance Absence Notice:</strong><br>
+        If you cannot attend a scheduled rehearsal or Sunday/Friday worship service, you <strong>MUST notify the team leadership at least TWO (2) WEEKS IN ADVANCE</strong> so setlists and roster arrangements can be modified.
+      </div>
+
+      <div class="info-card">
+        <strong>3. Emergency Exception:</strong><br>
+        In sudden emergencies (illness, mandatory school exam changes, family emergencies), notify leadership as soon as humanly possible.
+      </div>
+    </section>
+
+    <!-- 5. Standards of Holy Distinction -->
+    <section class="section-block">
+      <h2>5. Standards of Holy Distinction</h2>
+      <ul>
+        <li><strong>Sobriety & Substance Purity (1 Cor 6:19):</strong> Zero-tolerance abstinence from alcohol, vaping, e-cigarettes, and illegal drugs.</li>
+        <li><strong>Edifying Speech (Eph 4:29):</strong> No vulgarity, crude humor, or backbiting. Words must build up fellow team members.</li>
+        <li><strong>Digital & Social Media Integrity (Matt 5:16):</strong> Online conduct across public and private accounts (Finsta/Private stories) must reflect Christ.</li>
+        <li><strong>Daily Devotional Life (Psalm 119:105):</strong> Consistent personal Bible reading (QT) and prayer to maintain spiritual vitality.</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- 6. Application Form -->
+  <section class="covenant-card">
+    <h2 style="color: var(--brand-blue-dark); border-bottom: none; padding-bottom: 0;">6. LCYG Praise Team Application & Covenant (2026–2027)</h2>
+    <p>Please complete your application details and sign below.</p>
+
+    <form id="covenantForm" onsubmit="handleFormSubmit(event)" style="margin-top: 24px;">
+      <div class="form-group">
+        <label for="studentName">Student Full Name *</label>
+        <input type="text" id="studentName" class="form-input" placeholder="e.g. Joshua Kim" required>
+      </div>
+
+      <div class="form-group">
+        <label for="studentGrade">Grade (2026–2027 School Year) *</label>
+        <select id="studentGrade" class="form-select" required>
+          <option value="">Select Grade</option>
+          <option value="6th Grade">6th Grade</option>
+          <option value="7th Grade">7th Grade</option>
+          <option value="8th Grade">8th Grade</option>
+          <option value="9th Grade (Freshman)">9th Grade (Freshman)</option>
+          <option value="10th Grade (Sophomore)">10th Grade (Sophomore)</option>
+          <option value="11th Grade (Junior)">11th Grade (Junior)</option>
+          <option value="12th Grade (Senior)">12th Grade (Senior)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="studentEmail">Student Email Address *</label>
+        <input type="email" id="studentEmail" class="form-input" placeholder="student@gmail.com" required>
+      </div>
+
+      <div class="form-group">
+        <label>Position(s) Applying For (Select all that apply) *</label>
+        <div class="checkbox-grid">
+          <label class="checkbox-item"><input type="checkbox" name="position" value="Vocal"> Vocal</label>
+          <label class="checkbox-item"><input type="checkbox" name="position" value="Keyboard/Piano"> Keyboard / Piano</label>
+          <label class="checkbox-item"><input type="checkbox" name="position" value="Acoustic Guitar"> Acoustic Guitar</label>
+          <label class="checkbox-item"><input type="checkbox" name="position" value="Electric Guitar"> Electric Guitar</label>
+          <label class="checkbox-item"><input type="checkbox" name="position" value="Bass Guitar"> Bass Guitar</label>
+          <label class="checkbox-item"><input type="checkbox" name="position" value="Drums"> Drums</label>
+          <label class="checkbox-item"><input type="checkbox" name="position" value="Media/Sound Tech"> Media / Sound Tech</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="musicalExperience">Brief Musical Background & Reason for Applying</label>
+        <textarea id="musicalExperience" class="form-textarea" rows="3" placeholder="Tell us how long you have played/sung and why you want to serve on the praise team..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>Digital Signature (Draw below with mouse or touch) *</label>
+        <div class="signature-pad-wrapper">
+          <button type="button" class="clear-btn" onclick="clearSig()">Clear Signature</button>
+          <canvas id="sigCanvas"></canvas>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-btn">Submit Praise Team Application</button>
+    </form>
+
+    <span class="discreet-admin-btn" onclick="enableVisualEdit()">⚙️ Edit</span>
+  </section>
+</div>
+
+<div id="loadingOverlay" class="loading-overlay">
+  <div style="font-size: 24px;">📄 Submitting Application & Generating PDF...</div>
+  <p style="font-weight: 400; font-size: 14px; opacity: 0.8;">Please wait a moment while your document is saved.</p>
+</div>
+
+<script>
+  const GAS_API_URL = "https://script.google.com/macros/s/AKfycbwiuPrO1gbb9-j7Cb9X-Q7-i83XJQGphkg3YhnIzctZvtPmL7zQJ6x05qOPrXgrDLLjxA/exec";
+  let signaturePad;
+
+  window.addEventListener('DOMContentLoaded', () => {
+    const canvas = document.getElementById('sigCanvas');
+    signaturePad = new SignaturePad(canvas, { 
+      backgroundColor: 'rgba(255, 255, 255, 0)',
+      penColor: '#0f172a'
+    });
+
+    function resizeCanvas() {
+      const ratio = Math.max(window.devicePixelRatio || 1, 1);
+      canvas.width = canvas.offsetWidth * ratio;
+      canvas.height = canvas.offsetHeight * ratio;
+      canvas.getContext("2d").scale(ratio, ratio);
+      signaturePad.clear();
+    }
+
+    window.addEventListener("resize", resizeCanvas);
+    resizeCanvas();
+  });
+
+  function clearSig() {
+    signaturePad.clear();
+  }
+
+  function enableVisualEdit() {
+    const code = prompt("Enter Admin Passcode:");
+    if (code === "1004") {
+      const target = document.getElementById('handbookContent');
+      target.contentEditable = "true";
+      target.style.outline = "3px dashed #0284c7";
+      target.style.borderRadius = "12px";
+      target.style.padding = "10px";
+      
+      document.getElementById('saveBanner').style.display = "block";
+      alert("✏️ Editing Mode Enabled!\n\nYou can edit text on screen. When finished, click Save.");
+    } else if (code !== null) {
+      alert("Incorrect Passcode.");
+    }
+  }
+
+  function saveAndDownloadHTML() {
+    const target = document.getElementById('handbookContent');
+    target.contentEditable = "false";
+    target.style.outline = "none";
+    target.style.padding = "0";
+    document.getElementById('saveBanner').style.display = "none";
+
+    const fullDoc = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+    const blob = new Blob([fullDoc], { type: 'text/html' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'index.html';
+    a.click();
+
+    alert("🎉 Updated 'index.html' downloaded!");
+  }
+
+  async function handleFormSubmit(e) {
+    e.preventDefault();
+
+    const name = document.getElementById('studentName').value.trim();
+    const grade = document.getElementById('studentGrade').value;
+    const sEmail = document.getElementById('studentEmail').value.trim();
+    const exp = document.getElementById('musicalExperience').value.trim();
+
+    const selectedPositions = Array.from(document.querySelectorAll('input[name="position"]:checked'))
+      .map(cb => cb.value);
+
+    if (!name || !sEmail || !grade) {
+      alert("Please complete name, grade, and email address.");
+      return;
+    }
+
+    if (selectedPositions.length === 0) {
+      alert("Please select at least one position applying for.");
+      return;
+    }
+
+    if (signaturePad.isEmpty()) {
+      alert("Please provide your digital signature before submitting.");
+      return;
+    }
+
+    document.getElementById('loadingOverlay').style.display = 'flex';
+
+    const payload = {
+      studentName: name,
+      studentGrade: grade,
+      studentEmail: sEmail,
+      appliedPositions: selectedPositions.join(", "),
+      musicalExperience: exp,
+      signatureData: signaturePad.toDataURL(),
+      handbookBodyHtml: document.getElementById('handbookContent').innerHTML
+    };
+
+    try {
+      await fetch(GAS_API_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(payload)
+      });
+
+      document.getElementById('loadingOverlay').style.display = 'none';
+      alert("🎉 Your LCYG Praise Team Application has been successfully submitted!\n\nA signed PDF copy has been sent to your email and saved to Google Drive.");
+      window.location.reload();
+
+    } catch (err) {
+      document.getElementById('loadingOverlay').style.display = 'none';
+      alert("Submission encountered a network issue. Please check your connection.");
+      console.error(err);
+    }
+  }
+</script>
+
+</body>
+</html>
