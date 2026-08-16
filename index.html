@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Youth Group Worship Team Application</title>
+  <title>Youth Group Worship Team Application | LCYG</title>
   
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/signature_pad@4.0.0/dist/signature_pad.umd.min.js"></script>
@@ -17,7 +17,7 @@
       --slate-600: #475569;
       --slate-100: #f1f5f9;
       --bg-body: #f8fafc;
-      --card-shadow: 0 20px 25px -5px rgba(182, 226, 248, 0.3), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+      --card-shadow: 0 20px 25px -5px rgba(182, 226, 248, 0.35), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -38,41 +38,39 @@
       box-shadow: var(--card-shadow);
       border: 2px solid var(--brand-blue);
       overflow: hidden;
-      position: relative;
     }
 
+    /* Modern Hero Header */
     .hero-header {
       background: linear-gradient(135deg, #e0f2fe 0%, #b6e2f8 100%);
-      padding: 48px 32px;
+      padding: 44px 32px;
       text-align: center;
     }
 
+    /* Clean Natural PNG Logo */
     .official-logo {
-      width: 110px;
-      height: 110px;
-      border-radius: 50%;
+      width: 96px;
+      height: auto;
       object-fit: contain;
-      margin: 0 auto 16px auto;
-      border: 4px solid #ffffff;
-      box-shadow: 0 8px 16px rgba(0,0,0,0.08);
+      margin: 0 auto 12px auto;
       display: block;
-      background-color: #ffffff;
+      filter: drop-shadow(0 6px 12px rgba(2, 132, 199, 0.22));
     }
 
     .hero-title {
       font-size: 30px;
       font-weight: 800;
       color: var(--navy-900);
-      letter-spacing: -0.8px;
+      letter-spacing: -0.6px;
     }
 
     .hero-subtitle {
-      font-size: 14px;
+      font-size: 13px;
       color: #0369a1;
-      font-weight: 700;
+      font-weight: 800;
       margin-top: 6px;
       text-transform: uppercase;
-      letter-spacing: 1.2px;
+      letter-spacing: 1.4px;
     }
 
     .content-body {
@@ -80,7 +78,7 @@
     }
 
     .section-block {
-      margin-bottom: 38px;
+      margin-bottom: 40px;
     }
 
     h2 {
@@ -90,7 +88,7 @@
       display: flex;
       align-items: center;
       gap: 12px;
-      margin-bottom: 18px;
+      margin-bottom: 20px;
       border-bottom: 2px solid var(--slate-100);
       padding-bottom: 10px;
     }
@@ -102,13 +100,6 @@
       height: 22px;
       background: var(--brand-blue-dark);
       border-radius: 4px;
-    }
-
-    h3 {
-      font-size: 16px;
-      font-weight: 700;
-      color: var(--brand-blue-dark);
-      margin: 20px 0 8px 0;
     }
 
     p, li {
@@ -124,40 +115,84 @@
 
     li { margin-bottom: 6px; }
 
+    /* Elegant Scripture Card */
     .quote-card {
-      background: #f0f9ff;
+      background: linear-gradient(to right, #f0f9ff, #f8fafc);
       border-left: 4px solid var(--brand-blue-dark);
-      border-radius: 0 12px 12px 0;
-      padding: 20px 24px;
+      border-radius: 0 14px 14px 0;
+      padding: 22px 24px;
       font-style: italic;
       margin: 20px 0;
       color: #0c4a6e;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.02);
     }
 
-    .info-card {
+    /* Structured Policy Cards */
+    .policy-card {
       background: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-left: 5px solid var(--brand-blue-dark);
-      border-radius: 10px;
-      padding: 16px 20px;
-      margin-bottom: 14px;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 20px 22px;
+      margin-bottom: 18px;
+      transition: border-color 0.2s;
     }
 
-    .info-card strong {
+    .policy-card:hover {
+      border-color: var(--brand-blue);
+    }
+
+    .policy-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .policy-badge {
+      background: #e0f2fe;
+      color: var(--brand-blue-dark);
+      font-weight: 800;
+      font-size: 11px;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 6px;
+      letter-spacing: 0.5px;
+    }
+
+    .policy-title {
+      font-size: 16px;
+      font-weight: 800;
       color: var(--navy-900);
-      font-size: 15px;
     }
 
-    /* Form Styles */
+    .verse-card {
+      background: #f8fafc;
+      border-left: 3px solid var(--brand-blue-dark);
+      padding: 12px 16px;
+      font-style: italic;
+      margin: 10px 0 14px 0;
+      font-size: 14px;
+      color: #0369a1;
+      border-radius: 0 8px 8px 0;
+    }
+
+    /* Form Design */
+    .form-container-card {
+      background: #f8fafc;
+      border-top: 2px solid var(--brand-blue);
+      padding: 40px 36px;
+      position: relative;
+    }
+
     .form-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 16px;
-      margin-bottom: 16px;
+      margin-bottom: 24px;
     }
 
     .form-group {
-      margin-bottom: 20px;
+      margin-bottom: 22px;
     }
 
     .form-group.full-width {
@@ -174,40 +209,46 @@
 
     .form-input {
       width: 100%;
-      padding: 12px 16px;
+      padding: 13px 16px;
       border: 1px solid #cbd5e1;
       border-radius: 10px;
       font-size: 15px;
       background: #ffffff;
       font-family: inherit;
+      color: var(--navy-900);
+      transition: all 0.2s;
     }
 
-    /* Spacious Textarea for Multi-Paragraph Answers */
+    /* Spacious Multi-Paragraph Textarea */
     .form-textarea {
       width: 100%;
-      min-height: 140px;
+      min-height: 150px;
       padding: 14px 16px;
       border: 1px solid #cbd5e1;
       border-radius: 10px;
       font-size: 14.5px;
-      line-height: 1.6;
+      line-height: 1.65;
       background: #ffffff;
       font-family: inherit;
       resize: vertical;
       color: var(--navy-900);
+      transition: all 0.2s;
     }
 
     .form-textarea:focus, .form-input:focus {
       outline: none;
       border-color: var(--brand-blue-dark);
       box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+      background: #ffffff;
     }
 
-    .covenant-card {
-      background: #f8fafc;
-      border-top: 2px solid var(--brand-blue);
-      padding: 40px 36px;
-      position: relative;
+    .covenant-pledge-box {
+      background: #ffffff;
+      border: 2px solid var(--brand-blue);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin: 32px 0 24px 0;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.03);
     }
 
     .signature-pad-wrapper {
@@ -250,7 +291,12 @@
       border-radius: 12px;
       cursor: pointer;
       box-shadow: 0 10px 15px -3px rgba(2, 132, 199, 0.3);
-      margin-top: 16px;
+      margin-top: 12px;
+      transition: opacity 0.2s;
+    }
+
+    .submit-btn:hover {
+      opacity: 0.95;
     }
 
     .discreet-admin-btn {
@@ -263,11 +309,6 @@
       cursor: pointer;
       user-select: none;
       text-decoration: none;
-      transition: opacity 0.2s;
-    }
-
-    .discreet-admin-btn:hover {
-      opacity: 0.8;
     }
 
     .save-banner {
@@ -283,11 +324,6 @@
       box-shadow: 0 10px 20px rgba(0,0,0,0.25);
       z-index: 9999;
       cursor: pointer;
-      transition: transform 0.1s;
-    }
-
-    .save-banner:hover {
-      transform: scale(1.03);
     }
 
     .loading-overlay {
@@ -307,7 +343,7 @@
     @media (max-width: 640px) {
       body { padding: 0; }
       .app-container { border-radius: 0; border: none; }
-      .content-body, .covenant-card { padding: 24px 18px; }
+      .content-body, .form-container-card { padding: 24px 18px; }
       .form-grid { grid-template-columns: 1fr; }
       .form-group.full-width { grid-column: span 1; }
     }
@@ -320,14 +356,14 @@
 </div>
 
 <div class="app-container">
-  <!-- Header -->
+  <!-- Clean Header -->
   <header class="hero-header">
     <img src="lcyg-logo-trans.png" alt="LCYG Official Logo" class="official-logo">
     <h1 class="hero-title">Youth Group Worship Team Application</h1>
-    <p class="hero-subtitle">The Lord's Church of Austin Youth Group • LCYG</p>
+    <p class="hero-subtitle">The Lord's Church of Austin • LCYG</p>
   </header>
 
-  <!-- Main Content Body (Google Doc 100% Verbatim) -->
+  <!-- Verbatim Google Doc Content with all 5 Bible Verses -->
   <main class="content-body" id="handbookContent">
     
     <section class="section-block">
@@ -340,15 +376,24 @@
       <p style="font-weight: 700; color: var(--brand-blue-dark);">May our hearts glorify and honor Him with the talents He has provided us.</p>
     </section>
 
-    <!-- Commitments & Expectations Section -->
+    <!-- Commitments & Expectations Section with all 5 Scriptures -->
     <section class="section-block">
       <h2>Commitments & Expectations</h2>
       <p>As praise team members, we are also leaders of the church. Our lives are put on display and every action, word, and thought that we produce will be judged by others due to this leadership role. We ask that you be mindful in reflecting Christ in various parts of your life.</p>
       <p>As a valued member of our ministry, we ask that you prayerfully consider the following commitments:</p>
 
-      <div class="info-card">
-        <strong>Attendance</strong>
-        <p style="margin-top: 6px; margin-bottom: 6px;">We ask that you regularly attend:</p>
+      <!-- 1. Attendance -->
+      <div class="policy-card">
+        <div class="policy-header">
+          <span class="policy-badge">Commitment 1</span>
+          <span class="policy-title">Attendance</span>
+        </div>
+        <div class="verse-card">
+          <strong>1 Corinthians 4:1-2</strong><br>
+          “This is how one should regard us, as servants of Christ and stewards of the mysteries of God. Moreover, it is required of stewards that they be found faithful.”
+        </div>
+        <p>Attendance is not merely a rule; it is our faithful response as stewards who have been entrusted with a ministry by God.</p>
+        <p style="margin-bottom: 6px;">We ask that you regularly attend:</p>
         <ul style="margin-bottom: 8px;">
           <li>Sunday Youth Worship Services (10 am for rehearsal)</li>
           <li>Friday Services</li>
@@ -359,29 +404,62 @@
         <p style="margin-bottom: 0;">If you are unable to attend a Sunday service or Friday gathering, please communicate with David Oh at least two weeks in advance. We understand there may be valid reasons (e.g., visiting family, being out of town, medical emergencies), and we’re here to support you.</p>
       </div>
 
-      <div class="info-card">
-        <strong>Spiritual Formation</strong>
-        <p style="margin-top: 6px; margin-bottom: 0;">We encourage you to actively pursue your relationship with God through: Regular Bible reading and prayer, engaging in fellowship with others in the church community, and practicing spiritual disciplines that nourish your walk with Christ.</p>
+      <!-- 2. Spiritual Formation -->
+      <div class="policy-card">
+        <div class="policy-header">
+          <span class="policy-badge">Commitment 2</span>
+          <span class="policy-title">Spiritual Formation</span>
+        </div>
+        <div class="verse-card">
+          <strong>1 Timothy 4:7-8</strong><br>
+          “Have nothing to do with irreverent, silly myths. Rather train yourself for godliness; for while bodily training is of some value, godliness is of value in every way, as it holds promise for the present life and also for the life to come.”
+        </div>
+        <p style="margin-bottom: 0;">We encourage you to actively pursue your relationship with God through: Regular Bible reading and prayer, engaging in fellowship with others in the church community, and practicing spiritual disciplines that nourish your walk with Christ. Public worship on stage must flow from private devotion. We prioritize daily spiritual training over human effort.</p>
       </div>
 
-      <div class="info-card">
-        <strong>Dress Code</strong>
-        <p style="margin-top: 6px; margin-bottom: 0;">We don’t want to be a distraction on stage nor hinder anyone from setting their eyes on Christ only. Please dress formally (e.g., no basketball shorts, tank-top, slippers, short shorts, pajamas, revealing clothes). There is no reason to be showing your shoulders, stomach, toes, butts.</p>
+      <!-- 3. Dress Code -->
+      <div class="policy-card">
+        <div class="policy-header">
+          <span class="policy-badge">Commitment 3</span>
+          <span class="policy-title">Dress Code</span>
+        </div>
+        <div class="verse-card">
+          <strong>1 Corinthians 8:13 & 10:31</strong><br>
+          “Therefore, if food makes my brother stumble, I will never eat meat, lest I make my brother stumble.”<br>
+          “So, whether you eat or drink, or whatever you do, do all to the glory of God.”
+        </div>
+        <p style="margin-bottom: 0;">We don’t want to be a distraction on stage nor hinder anyone from setting their eyes on Christ only. Please dress formally (e.g., no basketball shorts, tank-top, slippers, short shorts, pajamas, revealing clothes). There is no reason to be showing your shoulders, stomach, toes, butts. Our dress code is an act of love and consideration, ensuring our appearance never distracts others or causes a brother or sister to stumble.</p>
       </div>
 
-      <div class="info-card">
-        <strong>Musical Duty</strong>
-        <p style="margin-top: 6px; margin-bottom: 0;">You must come to Friday and Sunday service, prepared to play all songs with your instruments without trouble. Mistakes are possible, but not knowing the song is a different thing. Please prepare with intention and desire to honor God with the skills God has provided you! <strong>Rehearsal time isn’t practice time.</strong></p>
+      <!-- 4. Musical Duty -->
+      <div class="policy-card">
+        <div class="policy-header">
+          <span class="policy-badge">Commitment 4</span>
+          <span class="policy-title">Musical Duty</span>
+        </div>
+        <div class="verse-card">
+          <strong>Colossians 3:23-24</strong><br>
+          “Whatever you do, work heartily, as for the Lord and not for men, knowing that from the Lord you will receive the inheritance as your reward. You are serving the Lord Christ.”
+        </div>
+        <p style="margin-bottom: 0;">You must come to Friday and Sunday service, prepared to play all songs with your instruments without trouble. Mistakes are possible, but not knowing the song is a different thing. Please prepare with intention and desire to honor God with the skills God has provided you! Rehearsal time isn’t practice time. Rehearsals and musical preparation are not just for smooth performance; the preparation itself is an offering of praise directly to God.</p>
       </div>
 
-      <div class="info-card">
-        <strong>Accountability & Personal Conduct</strong>
-        <p style="margin-top: 6px; margin-bottom: 6px;">We ask that you live with integrity, humility, and love, striving to honor God in both your public and private life. This includes:</p>
+      <!-- 5. Accountability & Personal Conduct -->
+      <div class="policy-card">
+        <div class="policy-header">
+          <span class="policy-badge">Commitment 5</span>
+          <span class="policy-title">Accountability & Personal Conduct</span>
+        </div>
+        <div class="verse-card">
+          <strong>1 Timothy 4:12</strong><br>
+          “Let no one despise you for your youth, but set the believers an example in speech, in conduct, in love, in faith, in purity.”
+        </div>
+        <p style="margin-bottom: 6px;">We ask that you live with integrity, humility, and love, striving to honor God in both your public and private life. This includes:</p>
         <ul style="margin-bottom: 8px;">
           <li>Speaking with wisdom and grace to edify the body of Christ</li>
           <li>Refraining from behaviors that contradict biblical teaching (e.g., dishonest academic or work practices, unloving language, wrongful social media postings, underage illegal activities…etc.)</li>
         </ul>
-        <p style="margin-bottom: 0;">We are all sinners that fall short of the holiness of God. We ask that you strive to be set apart from this world in that your standards are based on God’s standards, what the Holy Bible teaches and not what the world teaches. We do not ask you to be perfect but try your best to be sanctified and make a conscious effort to become more like Jesus.</p>
+        <p style="margin-bottom: 0;">We are all sinners that fall short of the holiness of God. We ask that you strive to be set apart from this world in that your standards are based on God’s standards, what the Holy Bible teaches and not what the world teaches. We do not ask you to be perfect but try your best to be sanctified and make a conscious effort to become more like Jesus. As leaders on stage, we are called to set a godly example in every area of our daily lives, both inside and outside the church.</p>
       </div>
     </section>
 
@@ -389,27 +467,36 @@
     <section class="section-block">
       <h2>Grace-Based Corrective Action Policy</h2>
 
-      <div class="info-card" style="border-left-color: #f59e0b;">
-        <strong>Step 1: Conversation with Director David Oh</strong>
-        <p style="margin-top: 6px; margin-bottom: 0;">If any of the commitments/expectations are broken, there will be a conversation to discuss the challenges you are facing and to discuss any support you are in need of.</p>
+      <div class="policy-card" style="border-left: 4px solid #f59e0b;">
+        <div class="policy-header">
+          <span class="policy-badge" style="background: #fef3c7; color: #d97706;">Step 1</span>
+          <span class="policy-title">Conversation with Director David Oh</span>
+        </div>
+        <p style="margin-bottom: 0;">If any of the commitments/expectations are broken, there will be a conversation to discuss the challenges you are facing and to discuss any support you are in need of.</p>
       </div>
 
-      <div class="info-card" style="border-left-color: #ea580c;">
-        <strong>Step 2: Conversation with Pastor Jongseok Han and Director David Oh</strong>
-        <p style="margin-top: 6px; margin-bottom: 0;">If commitments/expectations continue to be broken, there will be a conversation including the Pastor to discuss possibly stepping down temporarily to recalibrate spiritually and skillfully to serve the praise team again.</p>
+      <div class="policy-card" style="border-left: 4px solid #ea580c;">
+        <div class="policy-header">
+          <span class="policy-badge" style="background: #ffedd5; color: #c2410c;">Step 2</span>
+          <span class="policy-title">Conversation with Pastor Jongseok Han and Director David Oh</span>
+        </div>
+        <p style="margin-bottom: 0;">If commitments/expectations continue to be broken, there will be a conversation including the Pastor to discuss possibly stepping down temporarily to recalibrate spiritually and skillfully to serve the praise team again.</p>
       </div>
 
-      <div class="info-card" style="border-left-color: #dc2626;">
-        <strong>Step 3: Formal Re-Evaluation / Stepping Down</strong>
-        <p style="margin-top: 6px; margin-bottom: 0;">If commitments/expectations still continue to break, you will be asked to step down from the praise team indefinitely. This is for you to take time off from the praise team and grow personally with the Lord in that freed up space. Whenever you feel ready again, you may speak to Director David Oh, and the Director and Pastor will discuss if you will be allowed to serve the praise team again.</p>
+      <div class="policy-card" style="border-left: 4px solid #dc2626;">
+        <div class="policy-header">
+          <span class="policy-badge" style="background: #fee2e2; color: #b91c1c;">Step 3</span>
+          <span class="policy-title">Formal Re-Evaluation / Stepping Down</span>
+        </div>
+        <p style="margin-bottom: 0;">If commitments/expectations still continue to break, you will be asked to step down from the praise team indefinitely. This is for you to take time off from the praise team and grow personally with the Lord in that freed up space. Whenever you feel ready again, you may speak to Director David Oh, and the Director and Pastor will discuss if you will be allowed to serve the praise team again.</p>
       </div>
     </section>
   </main>
 
   <!-- Application Form & Covenant Section -->
-  <section class="covenant-card">
+  <section class="form-container-card">
     <h2>Worship Team Application Form</h2>
-    <p style="margin-bottom: 24px;">Please fill out your personal information, answer the short answer questions thoughtfully, and sign below.</p>
+    <p style="margin-bottom: 28px;">Please fill out your personal information, answer the short answer questions thoughtfully, and sign below.</p>
 
     <form id="covenantForm" onsubmit="handleFormSubmit(event)">
       
@@ -462,15 +549,15 @@
       </div>
 
       <!-- Short Answers (Generous Multi-Paragraph Inputs) -->
-      <h3 style="margin-top: 30px; margin-bottom: 16px; border-bottom: 2px solid var(--slate-100); padding-bottom: 8px;">Short Answers</h3>
+      <h3 style="font-size: 18px; font-weight: 800; color: var(--navy-900); margin: 32px 0 16px 0; border-bottom: 2px solid var(--slate-100); padding-bottom: 8px;">Short Answers</h3>
 
       <div class="form-group">
-        <label for="q1Testimony">1. Please share your testimony of how/when you met Christ. If you haven’t encountered Christ as your Lord and Saviour, please share where you are in your faith journey. *</label>
+        <label for="q1Testimony">1. Please share your testimony of how/when you met Christ. If you haven’t encountered Christ as your Lord and Saviour, then skip to question 2. *</label>
         <textarea id="q1Testimony" class="form-textarea" rows="6" placeholder="Take as much space as you need to share your story..." required></textarea>
       </div>
 
       <div class="form-group">
-        <label for="q2Relationship">2. Describe your current relationship with Christ. *</label>
+        <label for="q2Relationship">2. Describe your current relationship with God and describe who Christ is to you? *</label>
         <textarea id="q2Relationship" class="form-textarea" rows="5" placeholder="Share how you are currently walking with God in your daily life..." required></textarea>
       </div>
 
@@ -484,10 +571,10 @@
         <textarea id="q4Meaning" class="form-textarea" rows="5" placeholder="Share your heart and perspective on worship leadership and faithful stewardship..." required></textarea>
       </div>
 
-      <!-- Covenant Statement & Digital Signature -->
-      <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 20px; margin-top: 30px; margin-bottom: 20px;">
+      <!-- Covenant Pledge Box -->
+      <div class="covenant-pledge-box">
         <p style="font-size: 14.5px; line-height: 1.7; color: var(--navy-900); margin-bottom: 0;">
-          <strong>Praise Team Covenant:</strong><br>
+          <strong>Praise Team Member Covenant:</strong><br>
           <em>"I have fully read this document and commit to upholding the standard of character, conduct, and faith required of me as a Praise Team Member of Youth Group and a servant of God. I will put effort into committing to these standards to honor God and His people through my words and actions."</em>
         </p>
       </div>
@@ -513,11 +600,11 @@
 </div>
 
 <script>
+  // 목사님의 실제 찬양팀 Web App URL 연동 완료!
   const GAS_API_URL = "https://script.google.com/macros/s/AKfycbwiuPrO1gbb9-j7Cb9X-Q7-i83XJQGphkg3YhnIzctZvtPmL7zQJ6x05qOPrXgrDLLjxA/exec";
   let signaturePad;
 
   window.addEventListener('DOMContentLoaded', () => {
-    // 오늘 날짜 기본 세팅
     document.getElementById('appDate').value = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 
     const canvas = document.getElementById('sigCanvas');
