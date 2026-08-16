@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LCYG Youth Praise Team Application 2026-2027</title>
+  <title>Youth Group Worship Team Application</title>
   
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/signature_pad@4.0.0/dist/signature_pad.umd.min.js"></script>
@@ -48,8 +48,8 @@
     }
 
     .official-logo {
-      width: 120px;
-      height: 120px;
+      width: 110px;
+      height: 110px;
       border-radius: 50%;
       object-fit: contain;
       margin: 0 auto 16px auto;
@@ -60,14 +60,14 @@
     }
 
     .hero-title {
-      font-size: 32px;
+      font-size: 30px;
       font-weight: 800;
       color: var(--navy-900);
       letter-spacing: -0.8px;
     }
 
     .hero-subtitle {
-      font-size: 15px;
+      font-size: 14px;
       color: #0369a1;
       font-weight: 700;
       margin-top: 6px;
@@ -80,11 +80,11 @@
     }
 
     .section-block {
-      margin-bottom: 44px;
+      margin-bottom: 38px;
     }
 
     h2 {
-      font-size: 22px;
+      font-size: 21px;
       font-weight: 800;
       color: var(--navy-900);
       display: flex;
@@ -99,7 +99,7 @@
       content: '';
       display: inline-block;
       width: 6px;
-      height: 24px;
+      height: 22px;
       background: var(--brand-blue-dark);
       border-radius: 4px;
     }
@@ -108,7 +108,7 @@
       font-size: 16px;
       font-weight: 700;
       color: var(--brand-blue-dark);
-      margin: 20px 0 10px 0;
+      margin: 20px 0 8px 0;
     }
 
     p, li {
@@ -117,12 +117,12 @@
       margin-bottom: 12px;
     }
 
-    ul, ol {
+    ul {
       padding-left: 22px;
       margin-bottom: 16px;
     }
 
-    li { margin-bottom: 8px; }
+    li { margin-bottom: 6px; }
 
     .quote-card {
       background: #f0f9ff;
@@ -130,17 +130,8 @@
       border-radius: 0 12px 12px 0;
       padding: 20px 24px;
       font-style: italic;
-      margin: 24px 0;
+      margin: 20px 0;
       color: #0c4a6e;
-    }
-
-    .director-block {
-      margin-top: 28px;
-      background: #fafafa;
-      padding: 18px 24px;
-      border-radius: 14px;
-      border: 1px solid #e2e8f0;
-      border-left: 5px solid var(--brand-blue-dark);
     }
 
     .info-card {
@@ -148,7 +139,7 @@
       border: 1px solid #cbd5e1;
       border-left: 5px solid var(--brand-blue-dark);
       border-radius: 10px;
-      padding: 18px 20px;
+      padding: 16px 20px;
       margin-bottom: 14px;
     }
 
@@ -157,16 +148,20 @@
       font-size: 15px;
     }
 
-    /* Form & Checkbox Matrix */
-    .covenant-card {
-      background: #fafafa;
-      border-top: 2px solid var(--brand-blue);
-      padding: 40px 36px;
-      position: relative;
+    /* Form Styles */
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
     }
 
     .form-group {
       margin-bottom: 20px;
+    }
+
+    .form-group.full-width {
+      grid-column: span 2;
     }
 
     .form-group label {
@@ -177,7 +172,7 @@
       margin-bottom: 8px;
     }
 
-    .form-input, .form-select, .form-textarea {
+    .form-input {
       width: 100%;
       padding: 12px 16px;
       border: 1px solid #cbd5e1;
@@ -187,29 +182,32 @@
       font-family: inherit;
     }
 
-    .checkbox-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-      gap: 10px;
-      margin-top: 8px;
-    }
-
-    .checkbox-item {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      background: #ffffff;
+    /* Spacious Textarea for Multi-Paragraph Answers */
+    .form-textarea {
+      width: 100%;
+      min-height: 140px;
+      padding: 14px 16px;
       border: 1px solid #cbd5e1;
-      padding: 10px 14px;
-      border-radius: 8px;
-      font-size: 14px;
-      cursor: pointer;
+      border-radius: 10px;
+      font-size: 14.5px;
+      line-height: 1.6;
+      background: #ffffff;
+      font-family: inherit;
+      resize: vertical;
+      color: var(--navy-900);
     }
 
-    .checkbox-item input {
-      accent-color: var(--brand-blue-dark);
-      width: 17px;
-      height: 17px;
+    .form-textarea:focus, .form-input:focus {
+      outline: none;
+      border-color: var(--brand-blue-dark);
+      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+    }
+
+    .covenant-card {
+      background: #f8fafc;
+      border-top: 2px solid var(--brand-blue);
+      padding: 40px 36px;
+      position: relative;
     }
 
     .signature-pad-wrapper {
@@ -252,7 +250,7 @@
       border-radius: 12px;
       cursor: pointer;
       box-shadow: 0 10px 15px -3px rgba(2, 132, 199, 0.3);
-      margin-top: 12px;
+      margin-top: 16px;
     }
 
     .discreet-admin-btn {
@@ -310,7 +308,8 @@
       body { padding: 0; }
       .app-container { border-radius: 0; border: none; }
       .content-body, .covenant-card { padding: 24px 18px; }
-      .checkbox-grid { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .form-group.full-width { grid-column: span 1; }
     }
   </style>
 </head>
@@ -324,146 +323,173 @@
   <!-- Header -->
   <header class="hero-header">
     <img src="lcyg-logo-trans.png" alt="LCYG Official Logo" class="official-logo">
-    <h1 class="hero-title">LCYG Praise Team Application</h1>
-    <p class="hero-subtitle">The Lord's Church of Austin Youth Group • 2026–2027</p>
+    <h1 class="hero-title">Youth Group Worship Team Application</h1>
+    <p class="hero-subtitle">The Lord's Church of Austin Youth Group • LCYG</p>
   </header>
 
-  <!-- Main Content Body -->
+  <!-- Main Content Body (Google Doc 100% Verbatim) -->
   <main class="content-body" id="handbookContent">
     
-    <!-- 1. Letter from Praise Team Director -->
     <section class="section-block">
-      <h2>1. Letter from Praise Team Director</h2>
+      <p>Thank you for your interest in joining the praise team! This isn’t just a service opportunity, but a privilege and responsibility to worship with the congregation on stage. As Romans 12:1-2 says:</p>
+      
       <div class="quote-card">
-        "Yet a time is coming and has now come when the true worshipers will worship the Father in the Spirit and in truth, for they are the kind of worshipers the Father seeks." — John 4:23 (NIV)
+        "Therefore, I urge you, brothers and sisters, in view of God’s mercy, to offer your bodies as a living sacrifice, holy and pleasing to God—this is your true and proper worship. Do not conform to the pattern of this world, but be transformed by the renewing of your mind. Then you will be able to test and approve what God’s will is—his good, pleasing and perfect will."
       </div>
-      <p>Dear LCYG Student Worshiper,</p>
-      <p>Thank you for your interest and heart to serve on the <strong>LCYG Youth Praise Team</strong> at The Lord’s Church of Austin. Leading worship before God and standing before your peers is far more than musical performance, personal expression, or artistic talent. It is a sacred calling of humble servant leadership.</p>
-      <p>As a member of the praise team, you are called to prepare not only your instruments and voices, but most importantly <strong>your heart and life</strong>. True praise flows from a lifestyle that honors Jesus Christ seven days a week—at home, at school, and in your private spiritual walk.</p>
-      <p>We do not look for perfection or professional mastery; we look for <strong>faithfulness, humility, teachability, and a passion to encounter God</strong>. May this ministry be a place of spiritual transformation and deep joy as you worship Him.</p>
-      
-      <!-- Director Attribution Card -->
-      <div class="director-block">
-        <p style="margin: 0; font-weight: 800; color: var(--navy-900); font-size: 16px;">David Oh</p>
-        <p style="margin: 0; font-size: 13.5px; color: var(--slate-600);">Praise Team Director, LCYG • The Lord’s Church of Austin</p>
+
+      <p style="font-weight: 700; color: var(--brand-blue-dark);">May our hearts glorify and honor Him with the talents He has provided us.</p>
+    </section>
+
+    <!-- Commitments & Expectations Section -->
+    <section class="section-block">
+      <h2>Commitments & Expectations</h2>
+      <p>As praise team members, we are also leaders of the church. Our lives are put on display and every action, word, and thought that we produce will be judged by others due to this leadership role. We ask that you be mindful in reflecting Christ in various parts of your life.</p>
+      <p>As a valued member of our ministry, we ask that you prayerfully consider the following commitments:</p>
+
+      <div class="info-card">
+        <strong>Attendance</strong>
+        <p style="margin-top: 6px; margin-bottom: 6px;">We ask that you regularly attend:</p>
+        <ul style="margin-bottom: 8px;">
+          <li>Sunday Youth Worship Services (10 am for rehearsal)</li>
+          <li>Friday Services</li>
+          <li>Joint Worship Services</li>
+          <li>Youth Events (Retreat, Winter Conference, etc.)</li>
+          <li>Worship Team Meetings</li>
+        </ul>
+        <p style="margin-bottom: 0;">If you are unable to attend a Sunday service or Friday gathering, please communicate with David Oh at least two weeks in advance. We understand there may be valid reasons (e.g., visiting family, being out of town, medical emergencies), and we’re here to support you.</p>
+      </div>
+
+      <div class="info-card">
+        <strong>Spiritual Formation</strong>
+        <p style="margin-top: 6px; margin-bottom: 0;">We encourage you to actively pursue your relationship with God through: Regular Bible reading and prayer, engaging in fellowship with others in the church community, and practicing spiritual disciplines that nourish your walk with Christ.</p>
+      </div>
+
+      <div class="info-card">
+        <strong>Dress Code</strong>
+        <p style="margin-top: 6px; margin-bottom: 0;">We don’t want to be a distraction on stage nor hinder anyone from setting their eyes on Christ only. Please dress formally (e.g., no basketball shorts, tank-top, slippers, short shorts, pajamas, revealing clothes). There is no reason to be showing your shoulders, stomach, toes, butts.</p>
+      </div>
+
+      <div class="info-card">
+        <strong>Musical Duty</strong>
+        <p style="margin-top: 6px; margin-bottom: 0;">You must come to Friday and Sunday service, prepared to play all songs with your instruments without trouble. Mistakes are possible, but not knowing the song is a different thing. Please prepare with intention and desire to honor God with the skills God has provided you! <strong>Rehearsal time isn’t practice time.</strong></p>
+      </div>
+
+      <div class="info-card">
+        <strong>Accountability & Personal Conduct</strong>
+        <p style="margin-top: 6px; margin-bottom: 6px;">We ask that you live with integrity, humility, and love, striving to honor God in both your public and private life. This includes:</p>
+        <ul style="margin-bottom: 8px;">
+          <li>Speaking with wisdom and grace to edify the body of Christ</li>
+          <li>Refraining from behaviors that contradict biblical teaching (e.g., dishonest academic or work practices, unloving language, wrongful social media postings, underage illegal activities…etc.)</li>
+        </ul>
+        <p style="margin-bottom: 0;">We are all sinners that fall short of the holiness of God. We ask that you strive to be set apart from this world in that your standards are based on God’s standards, what the Holy Bible teaches and not what the world teaches. We do not ask you to be perfect but try your best to be sanctified and make a conscious effort to become more like Jesus.</p>
       </div>
     </section>
 
-    <!-- 2. Core Vision -->
+    <!-- Grace-Based Corrective Action Policy Section -->
     <section class="section-block">
-      <h2>2. Worship Ministry Core Vision</h2>
-      <div style="background: #f0f9ff; border: 2px solid var(--brand-blue); padding: 24px; border-radius: 16px; text-align: center; margin: 20px 0;">
-        <p style="font-size: 13px; font-weight: 800; color: var(--brand-blue-dark); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px;">LCYG Praise Team Vision</p>
-        <p style="font-size: 19px; font-weight: 800; color: var(--navy-900);">"Leading the Congregation into God's Presence<br>with Spirit, Truth, and Excellence."</p>
-        <p style="font-size: 13px; color: var(--slate-600); margin-top: 6px;">(Psalm 33:3)</p>
+      <h2>Grace-Based Corrective Action Policy</h2>
+
+      <div class="info-card" style="border-left-color: #f59e0b;">
+        <strong>Step 1: Conversation with Director David Oh</strong>
+        <p style="margin-top: 6px; margin-bottom: 0;">If any of the commitments/expectations are broken, there will be a conversation to discuss the challenges you are facing and to discuss any support you are in need of.</p>
       </div>
 
-      <div class="info-card">
-        <strong>1. Worshiper First, Musician Second:</strong><br>
-        A praise team member is first and foremost a sincere worshiper. If we cannot worship God in the pew with our hearts, we cannot lead others from the platform.
-      </div>
-      <div class="info-card">
-        <strong>2. Musical Stewardship & Excellence:</strong><br>
-        We honor God by offering our best preparation. Practice songs thoroughly at home prior to scheduled rehearsals.
-      </div>
-      <div class="info-card">
-        <strong>3. Servant Heart & Unity:</strong><br>
-        No personal ego or competition. We serve each other and build team unity through prayer and mutual encouragement.
-      </div>
-    </section>
-
-    <!-- 3. Available Positions -->
-    <section class="section-block">
-      <h2>3. Available Praise Team Positions</h2>
-      <ul>
-        <li><strong>Vocal Team (Soprano / Alto / Tenor):</strong> Leading congregation in song, vocal harmony, melody confidence, and engaging stage posture.</li>
-        <li><strong>Acoustic Guitar:</strong> Providing rhythmic structure, song intros/outros, and dynamic chord transitions.</li>
-        <li><strong>Electric Guitar:</strong> Melodic lead lines, ambient textures, volume swells, and rhythmic drive.</li>
-        <li><strong>Keyboard / Piano / Synthesizer:</strong> Harmonic foundation, chord voicing, and atmospheric pads.</li>
-        <li><strong>Bass Guitar:</strong> Grounding the groove, timing coordination with drums, and harmonic root structure.</li>
-        <li><strong>Drums & Percussion:</strong> Setting tempo, dynamic build-ups, accents, and maintaining pocket rhythm.</li>
-        <li><strong>AV & Media Tech:</strong> Managing PPT slides, lyrics sync, stage microphones, sound mixer balancing, and live stream camera.</li>
-      </ul>
-    </section>
-
-    <!-- 4. Rehearsal & Attendance Policy -->
-    <section class="section-block">
-      <h2>4. Rehearsal & Attendance Policy</h2>
-      
-      <div class="info-card">
-        <strong>1. Punctuality for Rehearsals & Call Times:</strong><br>
-        Members must arrive on time for scheduled rehearsals and pre-service sound checks. Arriving early to set up personal instruments and tune is essential.
+      <div class="info-card" style="border-left-color: #ea580c;">
+        <strong>Step 2: Conversation with Pastor Jongseok Han and Director David Oh</strong>
+        <p style="margin-top: 6px; margin-bottom: 0;">If commitments/expectations continue to be broken, there will be a conversation including the Pastor to discuss possibly stepping down temporarily to recalibrate spiritually and skillfully to serve the praise team again.</p>
       </div>
 
-      <div class="info-card">
-        <strong>2. Mandatory 2-Week Advance Absence Notice:</strong><br>
-        If you cannot attend a scheduled rehearsal or Sunday/Friday worship service, you <strong>MUST notify the team leadership at least TWO (2) WEEKS IN ADVANCE</strong> so setlists and roster arrangements can be modified.
+      <div class="info-card" style="border-left-color: #dc2626;">
+        <strong>Step 3: Formal Re-Evaluation / Stepping Down</strong>
+        <p style="margin-top: 6px; margin-bottom: 0;">If commitments/expectations still continue to break, you will be asked to step down from the praise team indefinitely. This is for you to take time off from the praise team and grow personally with the Lord in that freed up space. Whenever you feel ready again, you may speak to Director David Oh, and the Director and Pastor will discuss if you will be allowed to serve the praise team again.</p>
       </div>
-
-      <div class="info-card">
-        <strong>3. Emergency Exception:</strong><br>
-        In sudden emergencies (illness, mandatory school exam changes, family emergencies), notify leadership as soon as humanly possible.
-      </div>
-    </section>
-
-    <!-- 5. Standards of Holy Distinction -->
-    <section class="section-block">
-      <h2>5. Standards of Holy Distinction</h2>
-      <ul>
-        <li><strong>Sobriety & Substance Purity (1 Cor 6:19):</strong> Zero-tolerance abstinence from alcohol, vaping, e-cigarettes, and illegal drugs.</li>
-        <li><strong>Edifying Speech (Eph 4:29):</strong> No vulgarity, crude humor, or backbiting. Words must build up fellow team members.</li>
-        <li><strong>Digital & Social Media Integrity (Matt 5:16):</strong> Online conduct across public and private accounts (Finsta/Private stories) must reflect Christ.</li>
-        <li><strong>Daily Devotional Life (Psalm 119:105):</strong> Consistent personal Bible reading (QT) and prayer to maintain spiritual vitality.</li>
-      </ul>
     </section>
   </main>
 
-  <!-- 6. Application Form -->
+  <!-- Application Form & Covenant Section -->
   <section class="covenant-card">
-    <h2 style="color: var(--brand-blue-dark); border-bottom: none; padding-bottom: 0;">6. LCYG Praise Team Application & Covenant (2026–2027)</h2>
-    <p>Please complete your application details and sign below.</p>
+    <h2>Worship Team Application Form</h2>
+    <p style="margin-bottom: 24px;">Please fill out your personal information, answer the short answer questions thoughtfully, and sign below.</p>
 
-    <form id="covenantForm" onsubmit="handleFormSubmit(event)" style="margin-top: 24px;">
-      <div class="form-group">
-        <label for="studentName">Student Full Name *</label>
-        <input type="text" id="studentName" class="form-input" placeholder="e.g. Joshua Kim" required>
-      </div>
+    <form id="covenantForm" onsubmit="handleFormSubmit(event)">
+      
+      <!-- Basic Info Fields -->
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="studentName">Name *</label>
+          <input type="text" id="studentName" class="form-input" placeholder="e.g. Joshua Kim" required>
+        </div>
 
-      <div class="form-group">
-        <label for="studentGrade">Grade (2026–2027 School Year) *</label>
-        <select id="studentGrade" class="form-select" required>
-          <option value="">Select Grade</option>
-          <option value="6th Grade">6th Grade</option>
-          <option value="7th Grade">7th Grade</option>
-          <option value="8th Grade">8th Grade</option>
-          <option value="9th Grade (Freshman)">9th Grade (Freshman)</option>
-          <option value="10th Grade (Sophomore)">10th Grade (Sophomore)</option>
-          <option value="11th Grade (Junior)">11th Grade (Junior)</option>
-          <option value="12th Grade (Senior)">12th Grade (Senior)</option>
-        </select>
-      </div>
+        <div class="form-group">
+          <label for="appDate">Date *</label>
+          <input type="text" id="appDate" class="form-input" required>
+        </div>
 
-      <div class="form-group">
-        <label for="studentEmail">Student Email Address *</label>
-        <input type="email" id="studentEmail" class="form-input" placeholder="student@gmail.com" required>
-      </div>
+        <div class="form-group">
+          <label for="phone">Phone # *</label>
+          <input type="tel" id="phone" class="form-input" placeholder="e.g. 512-123-4567" required>
+        </div>
 
-      <div class="form-group">
-        <label>Position(s) Applying For (Select all that apply) *</label>
-        <div class="checkbox-grid">
-          <label class="checkbox-item"><input type="checkbox" name="position" value="Vocal"> Vocal</label>
-          <label class="checkbox-item"><input type="checkbox" name="position" value="Keyboard/Piano"> Keyboard / Piano</label>
-          <label class="checkbox-item"><input type="checkbox" name="position" value="Acoustic Guitar"> Acoustic Guitar</label>
-          <label class="checkbox-item"><input type="checkbox" name="position" value="Electric Guitar"> Electric Guitar</label>
-          <label class="checkbox-item"><input type="checkbox" name="position" value="Bass Guitar"> Bass Guitar</label>
-          <label class="checkbox-item"><input type="checkbox" name="position" value="Drums"> Drums</label>
-          <label class="checkbox-item"><input type="checkbox" name="position" value="Media/Sound Tech"> Media / Sound Tech</label>
+        <div class="form-group">
+          <label for="graduatingClass">Graduating Class *</label>
+          <input type="text" id="graduatingClass" class="form-input" placeholder="e.g. Class of 2028" required>
+        </div>
+
+        <div class="form-group">
+          <label for="school">School *</label>
+          <input type="text" id="school" class="form-input" placeholder="e.g. Cedar Park High School" required>
+        </div>
+
+        <div class="form-group">
+          <label for="studentEmail">Email *</label>
+          <input type="email" id="studentEmail" class="form-input" placeholder="student@gmail.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="dob">Date of Birth *</label>
+          <input type="text" id="dob" class="form-input" placeholder="e.g. MM/DD/YYYY" required>
+        </div>
+
+        <div class="form-group">
+          <label for="homeAddress">Home Address *</label>
+          <input type="text" id="homeAddress" class="form-input" placeholder="Street, City, State, ZIP" required>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="instrument">What instrument are you interested in? *</label>
+          <input type="text" id="instrument" class="form-input" placeholder="e.g. Vocal (Alto), Acoustic Guitar, Drums, Keyboard, Media/Sound..." required>
         </div>
       </div>
 
+      <!-- Short Answers (Generous Multi-Paragraph Inputs) -->
+      <h3 style="margin-top: 30px; margin-bottom: 16px; border-bottom: 2px solid var(--slate-100); padding-bottom: 8px;">Short Answers</h3>
+
       <div class="form-group">
-        <label for="musicalExperience">Brief Musical Background & Reason for Applying</label>
-        <textarea id="musicalExperience" class="form-textarea" rows="3" placeholder="Tell us how long you have played/sung and why you want to serve on the praise team..."></textarea>
+        <label for="q1Testimony">1. Please share your testimony of how/when you met Christ. If you haven’t encountered Christ as your Lord and Saviour, please share where you are in your faith journey. *</label>
+        <textarea id="q1Testimony" class="form-textarea" rows="6" placeholder="Take as much space as you need to share your story..." required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="q2Relationship">2. Describe your current relationship with Christ. *</label>
+        <textarea id="q2Relationship" class="form-textarea" rows="5" placeholder="Share how you are currently walking with God in your daily life..." required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="q3Strengths">3. What are your strengths as a leader and what can you bring to the team? How can you improve as a leader, especially in the role you want to serve in? *</label>
+        <textarea id="q3Strengths" class="form-textarea" rows="5" placeholder="Share your strengths, what you bring, and areas you hope to grow in..." required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="q4Meaning">4. What does it mean to be a worship team member/leader? How can you steward this role faithfully? *</label>
+        <textarea id="q4Meaning" class="form-textarea" rows="5" placeholder="Share your heart and perspective on worship leadership and faithful stewardship..." required></textarea>
+      </div>
+
+      <!-- Covenant Statement & Digital Signature -->
+      <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 20px; margin-top: 30px; margin-bottom: 20px;">
+        <p style="font-size: 14.5px; line-height: 1.7; color: var(--navy-900); margin-bottom: 0;">
+          <strong>Praise Team Covenant:</strong><br>
+          <em>"I have fully read this document and commit to upholding the standard of character, conduct, and faith required of me as a Praise Team Member of Youth Group and a servant of God. I will put effort into committing to these standards to honor God and His people through my words and actions."</em>
+        </p>
       </div>
 
       <div class="form-group">
@@ -474,7 +500,7 @@
         </div>
       </div>
 
-      <button type="submit" class="submit-btn">Submit Praise Team Application</button>
+      <button type="submit" class="submit-btn">Submit Worship Team Application</button>
     </form>
 
     <span class="discreet-admin-btn" onclick="enableVisualEdit()">⚙️ Edit</span>
@@ -491,6 +517,9 @@
   let signaturePad;
 
   window.addEventListener('DOMContentLoaded', () => {
+    // 오늘 날짜 기본 세팅
+    document.getElementById('appDate').value = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+
     const canvas = document.getElementById('sigCanvas');
     signaturePad = new SignaturePad(canvas, { 
       backgroundColor: 'rgba(255, 255, 255, 0)',
@@ -550,20 +579,22 @@
     e.preventDefault();
 
     const name = document.getElementById('studentName').value.trim();
-    const grade = document.getElementById('studentGrade').value;
+    const dateVal = document.getElementById('appDate').value.trim();
+    const phoneVal = document.getElementById('phone').value.trim();
+    const gradVal = document.getElementById('graduatingClass').value.trim();
+    const schoolVal = document.getElementById('school').value.trim();
     const sEmail = document.getElementById('studentEmail').value.trim();
-    const exp = document.getElementById('musicalExperience').value.trim();
+    const dobVal = document.getElementById('dob').value.trim();
+    const addressVal = document.getElementById('homeAddress').value.trim();
+    const instVal = document.getElementById('instrument').value.trim();
 
-    const selectedPositions = Array.from(document.querySelectorAll('input[name="position"]:checked'))
-      .map(cb => cb.value);
+    const q1 = document.getElementById('q1Testimony').value.trim();
+    const q2 = document.getElementById('q2Relationship').value.trim();
+    const q3 = document.getElementById('q3Strengths').value.trim();
+    const q4 = document.getElementById('q4Meaning').value.trim();
 
-    if (!name || !sEmail || !grade) {
-      alert("Please complete name, grade, and email address.");
-      return;
-    }
-
-    if (selectedPositions.length === 0) {
-      alert("Please select at least one position applying for.");
+    if (!name || !sEmail || !phoneVal || !instVal || !q1 || !q2 || !q3 || !q4) {
+      alert("Please complete all required fields.");
       return;
     }
 
@@ -576,12 +607,19 @@
 
     const payload = {
       studentName: name,
-      studentGrade: grade,
+      date: dateVal,
+      phone: phoneVal,
+      graduatingClass: gradVal,
+      school: schoolVal,
       studentEmail: sEmail,
-      appliedPositions: selectedPositions.join(", "),
-      musicalExperience: exp,
-      signatureData: signaturePad.toDataURL(),
-      handbookBodyHtml: document.getElementById('handbookContent').innerHTML
+      dob: dobVal,
+      homeAddress: addressVal,
+      instrument: instVal,
+      q1Testimony: q1,
+      q2Relationship: q2,
+      q3Strengths: q3,
+      q4Meaning: q4,
+      signatureData: signaturePad.toDataURL()
     };
 
     try {
@@ -592,7 +630,7 @@
       });
 
       document.getElementById('loadingOverlay').style.display = 'none';
-      alert("🎉 Your LCYG Praise Team Application has been successfully submitted!\n\nA signed PDF copy has been sent to your email and saved to Google Drive.");
+      alert("🎉 Your Youth Group Worship Team Application has been successfully submitted!\n\nA copy of your completed application has been sent to your email and saved to Google Drive.");
       window.location.reload();
 
     } catch (err) {
